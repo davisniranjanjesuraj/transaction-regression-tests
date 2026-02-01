@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Login</title>
+</head>
+<body>
+    <h1>Bank Login</h1>
+    <form id="loginForm" onsubmit="return login()">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <button type="submit" id="login">Login</button>
+    </form>
+
+    <p id="loginStatus"></p>
+
+    <script>
+        function login() {
+            var username = document.getElementById('username').value;
+            var password = document.getElementById('password').value;
+
+            // Simple login logic
+            if(username === "admin" && password === "admin123") {
+                // redirect to transaction page
+                window.location.href = "transaction.html";
+            } else {
+                document.getElementById('loginStatus').innerText = "Invalid credentials";
+            }
+            return false; // prevent form submission
+        }
+    </script>
+</body>
+</html>

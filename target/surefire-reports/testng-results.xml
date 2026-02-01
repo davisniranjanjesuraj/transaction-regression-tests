@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-30T15:26:39 IST" name="TransactionRegressionSuite" finished-at="2026-01-30T15:26:42 IST" duration-ms="2969">
+    <groups>
+    </groups>
+    <test started-at="2026-01-30T15:26:39 IST" name="TransactionTests" finished-at="2026-01-30T15:26:42 IST" duration-ms="2969">
+      <class name="tests.TransactionTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TransactionTests@76505305]" started-at="2026-01-30T15:26:39 IST" name="setup" finished-at="2026-01-30T15:26:41 IST" duration-ms="2075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInsufficientFunds()[pri:0, instance:tests.TransactionTests@76505305]" started-at="2026-01-30T15:26:41 IST" name="testInsufficientFunds" finished-at="2026-01-30T15:26:41 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInsufficientFunds -->
+        <test-method signature="testPostTransactionSuccess()[pri:0, instance:tests.TransactionTests@76505305]" started-at="2026-01-30T15:26:41 IST" name="testPostTransactionSuccess" finished-at="2026-01-30T15:26:41 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostTransactionSuccess -->
+        <test-method signature="testReverseTransactionSuccess()[pri:0, instance:tests.TransactionTests@76505305]" started-at="2026-01-30T15:26:41 IST" name="testReverseTransactionSuccess" finished-at="2026-01-30T15:26:41 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReverseTransactionSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TransactionTests@76505305]" started-at="2026-01-30T15:26:41 IST" name="tearDown" finished-at="2026-01-30T15:26:42 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TransactionTests -->
+    </test> <!-- TransactionTests -->
+  </suite> <!-- TransactionRegressionSuite -->
+</testng-results>

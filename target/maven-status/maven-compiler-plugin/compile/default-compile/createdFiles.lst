@@ -1,0 +1,4 @@
+pages\BasePage.class
+pages\TransactionPage.class
+pages\LoginPage.class
+com\bank\tests\App.class

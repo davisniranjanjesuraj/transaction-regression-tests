@@ -1,0 +1,4 @@
+account,amount,action,expected_status
+12345,500,post,Success
+12345,200,reverse,Success
+67890,1000,post,Insufficient Funds

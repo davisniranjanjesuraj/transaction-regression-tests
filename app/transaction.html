@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Transaction Page</title>
+</head>
+<body>
+    <h1>Transactions</h1>
+
+    <label for="account">Account:</label>
+    <input type="text" id="account"><br><br>
+
+    <label for="amount">Amount:</label>
+    <input type="number" id="amount"><br><br>
+
+    <button id="post" onclick="postTransaction()">Post Transaction</button>
+    <button id="reverse" onclick="reverseTransaction()">Reverse Transaction</button>
+
+    <p id="status"></p>
+
+    <script>
+        function postTransaction() {
+            var account = document.getElementById('account').value;
+            var amount = parseFloat(document.getElementById('amount').value);
+
+            // Mock logic for insufficient funds
+            if(account === "67890" && amount > 500) {
+                document.getElementById('status').innerText = "Insufficient Funds";
+            } else {
+                document.getElementById('status').innerText = "Success";
+            }
+        }
+
+        function reverseTransaction() {
+            var account = document.getElementById('account').value;
+            var amount = parseFloat(document.getElementById('amount').value);
+
+            // Mock logic for reverse
+            if(account === "67890" && amount > 500) {
+                document.getElementById('status').innerText = "Insufficient Funds";
+            } else {
+                document.getElementById('status').innerText = "Success";
+            }
+        }
+    </script>
+</body>
+</html>
